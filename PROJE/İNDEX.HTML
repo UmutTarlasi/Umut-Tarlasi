@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Çiçek Tarlası</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🌸 Umut Tarlası 🌸</h1>
+  </header>
+
+  <!-- Çiçek Seçim Ekranı -->
+  <section id="flowerSelection">
+    <h2>Bir çiçek seç 💐</h2>
+    <div class="flower-options">
+      <img src="images/cicek1.png" class="flowerOption" data-flower="images/cicek1.png" />
+      <img src="images/cicek2.png" class="flowerOption" data-flower="images/cicek2.png" />
+      <img src="images/cicek3.png" class="flowerOption" data-flower="images/cicek3.png" />
+    </div>
+  </section>
+
+  <!-- Tarla Ekranı -->
+  <section id="gardenSection" class="hidden">
+    <div id="stats">
+      🌼 Ekilen Çiçek Sayısı: <span id="flowerCount">0</span>
+    </div>
+
+    <div id="formArea">
+      <input type="text" id="username" placeholder="İsmini yaz 🌷" />
+      <button id="plantBtn">Çiçek Ekle 🌸</button>
+      <button id="waterBtn">💧 Sula</button>
+    </div>
+
+    <div id="garden"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
